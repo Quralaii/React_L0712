@@ -1,4 +1,11 @@
-export default function TableIcon({ shape, color }) {
+import type { TableShape } from '../types.ts'
+
+interface Props {
+  shape: TableShape
+  color: string
+}
+
+export default function TableIcon({ shape, color }: Props) {
   const leg = '#3a3a3a'
   return (
     <svg viewBox="0 0 200 140" role="img" aria-hidden="true" className="table-icon">

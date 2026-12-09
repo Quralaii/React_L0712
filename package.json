@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "typecheck": "tsc",
+    "build": "tsc && vite build",
     "preview": "vite preview",
     "deploy": "cf deploy"
   },
@@ -15,8 +16,11 @@
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "^2.0.1",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
     "cf": "^0.15.0",
+    "typescript": "^7.0.2",
     "vite": "^8.4.2"
   },
   "allowScripts": {

@@ -1,4 +1,6 @@
-export const products = [
+import type { Product } from '../types.ts'
+
+export const products: Product[] = [
   {
     id: 1,
     name: 'Обеденный стол «Осло»',

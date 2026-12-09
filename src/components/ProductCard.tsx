@@ -1,8 +1,14 @@
-import TableIcon from './TableIcon.jsx'
+import TableIcon from './TableIcon.tsx'
+import type { Product } from '../types.ts'
 
-const money = (n) => n.toLocaleString('ru-RU') + ' ₸'
+const money = (n: number) => n.toLocaleString('ru-RU') + ' ₸'
 
-export default function ProductCard({ product, onAdd }) {
+interface Props {
+  product: Product
+  onAdd: (product: Product) => void
+}
+
+export default function ProductCard({ product, onAdd }: Props) {
   const { name, category, price, oldPrice, size, material, color, shape, inStock, description } = product
   return (
     <article className="card">

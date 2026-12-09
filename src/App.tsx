@@ -1,9 +1,10 @@
 import { useState } from 'react'
-import { products } from './data/products.js'
-import ProductCard from './components/ProductCard.jsx'
+import { products } from './data/products.ts'
+import ProductCard from './components/ProductCard.tsx'
+import type { Product } from './types.ts'
 
 export default function App() {
-  const [cart, setCart] = useState([])
+  const [cart, setCart] = useState<Product[]>([])
   const total = cart.reduce((sum, p) => sum + p.price, 0)
 
   return (
